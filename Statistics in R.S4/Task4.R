@@ -1,6 +1,6 @@
 
 # ============================================================
-# SESSION 3 - INFERENTIAL STATISTICS
+# SESSION 4 - INFERENTIAL STATISTICS
 # COMPLETE PRACTICAL TASKS
 #
 # Task 1: Sleep Study
